@@ -17,7 +17,11 @@ La consigna de cada fase está en los `.docx` de la carpeta superior (`../Prompt
 - ✅ Traducciones manuales de tiendas y categorías en `data/external/`.
 - ✅ Repositorio git (`main`) publicado en GitHub (público): https://github.com/robfarfan/future-sales-rf-pd-2026
 - ✅ Fase 2: notebooks 02 a 05 ejecutados en VS Code con sus salidas, operadores, pipelines `.pkl` y predicciones de test. Integrada a `main` con el PR #1 (merge `23a87f8`). La rama `feature/fase2-pipeline` se **conserva** (local y en GitHub) como entregable de la consigna hasta que se califique.
-- ⬜ Script de inferencia con pytest y CLI, MLflow y API (fases siguientes de la skill).
+- ✅ Fase 3: API y web app, en **repositorios independientes** al mismo nivel que este. Se siguen trabajando desde allí, cada uno con su `CLAUDE.md` y su `CONTINUAR_SESION.md`:
+  - `../predict_future_sales_api` → `robfarfan/predict_future_sales_api`. Copia de aquí `models/pipeline_completo.pkl` y `future_sales/{features,dataset}.py`: si cambian, hay que copiarlos de nuevo.
+  - `../predict_future_sales_webapp` → `robfarfan/predict_future_sales_webapp`. Genera sus datos desde `data/` con `scripts/generar_datos.py`, y repite en `services/historial.py` la definición de los lags.
+  - `../presentación/Presentacion_Predict_Future_Sales.pptx`: presentación del proyecto completo, con notas del orador.
+- ⬜ MLflow (opcional; la consigna no lo pide).
 
 ## Estructura relevante
 
